@@ -4,7 +4,7 @@ cd /lustre/scratch1/turquoise/vvv/waffle/mads/cwlspt02.jl
 julia start-wtrw.jl
 ```
 
-start-wtrw.jl
+start-wtrw.jl:
 ```
 info("Start ...")
 include(joinpath(Pkg.dir("Mads"), "src/MadsParallel.jl"))
