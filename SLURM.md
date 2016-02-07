@@ -17,4 +17,7 @@ println("set")
 @everywhere cd(workingdir)
 
 md = Mads.loadmadsfile(Pkg.dir("Mads") * "/examples/tests/test-sobol.mads")
+
+@time Mads.saltelli(md, N=100)
+@time Mads.saltelliparallel(md, N=100)
 ```
