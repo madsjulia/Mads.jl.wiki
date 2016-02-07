@@ -18,6 +18,6 @@ println("set")
 
 md = Mads.loadmadsfile(Pkg.dir("Mads") * "/examples/tests/test-sobol.mads")
 
-@time Mads.saltelli(md, N=100)
-@time Mads.saltelliparallel(md, 10, N=10)
+@time Mads.saltelli(md, N=400) # 400 forward runs
+@time Mads.saltelliparallel(md, 4, N=100) # 100 forward runs on 4 nodes 
 ```
